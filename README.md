@@ -1,10 +1,10 @@
 # 👋 Hi there 
 
-Frontend Engineer with 4.5+ years of experience building high-performance, scalable applications using React, TypeScript, JavaScript, Next.js, and Node.js.
+Full-Stack Engineer with 5 years of experience, working across React, TypeScript, Node.js, and Go.
 
-Delivered complex UI features for enterprise clients including IKEA, Samsung, and L'Oreal at Insider. Currently building applications for 10M+ users at Huawei.
+Currently at Guanex, building a logistics ERP end to end with a React/TypeScript frontend and a Go backend. Before that, I worked on the HarmonyOS Gallery app at Huawei, used by 10M+ people, and built solutions for enterprise clients like IKEA, Samsung, and L'Oreal at Insider.
 
-METU Civil Engineering graduate with a strong analytical background.
+I graduated from METU in Civil Engineering, which gave me a strong analytical background.
 
 ## 🔧 Technologies & Tools
 
